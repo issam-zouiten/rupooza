@@ -1,0 +1,21 @@
+-- ============================================================================
+-- Rupooza Arcade Arena — Optional Supabase pg_cron Scheduler
+-- Use this ONLY if you prefer pg_cron over Vercel Cron (vercel.json).
+-- Enable pg_cron + pg_net in Supabase Dashboard -> Database -> Extensions.
+-- Replace YOUR_APP_URL and YOUR_CRON_SECRET before executing.
+-- ============================================================================
+
+-- select cron.schedule(
+--   'rupooza-arena-phase-scheduler',
+--   '*/5 * * * *',
+--   $$
+--   select net.http_post(
+--     url := 'https://YOUR_APP_URL/api/arena/cron',
+--     headers := jsonb_build_object(
+--       'Content-Type', 'application/json',
+--       'Authorization', 'Bearer YOUR_CRON_SECRET'
+--     ),
+--     body := '{}'::jsonb
+--   );
+--   $$
+-- );

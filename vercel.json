@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/arena/cron",
+      "schedule": "0 19 * * *"
+    }
+  ]
+}
