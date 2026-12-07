@@ -184,11 +184,11 @@ export function AuthModal({
 
         {/* Brand Header */}
         <div className="mb-6 flex flex-col items-center text-center">
-          <div className="mb-3 h-14 w-14 overflow-hidden rounded-2xl border-2 border-arcade-yellow/70 bg-arcade-mid shadow-neon-yellow">
+          <div className="mb-3 h-14 w-14 overflow-hidden rounded-2xl border border-arcade-cyan/50 bg-arcade-mid shadow-neon-yellow">
             <img
-              src="/rupooza-logo.jpg"
+              src="/icons/icon-192.png"
               alt="Rupooza"
-              className="h-full w-full scale-110 object-cover"
+              className="h-full w-full object-cover"
             />
           </div>
           <h2 id="auth-modal-title" className="arcade-text-shadow text-2xl font-black text-white">

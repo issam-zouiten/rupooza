@@ -48,9 +48,9 @@ export function Navbar() {
           >
             <div className="h-8 w-8 overflow-hidden rounded-full border border-arcade-cyan/70 bg-arcade-mid sm:h-9 sm:w-9">
               <img
-                src="/rupooza-logo.jpg"
+                src="/icons/icon-192.png"
                 alt="Rupooza"
-                className="h-full w-full scale-110 object-cover"
+                className="h-full w-full object-cover"
               />
             </div>
             <div className="flex flex-col text-right leading-tight">
